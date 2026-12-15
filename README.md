@@ -1,8 +1,12 @@
 # TechSpace
 PLATAFORMA PARA APOIO E DESENVOLVIMENTO EM ANÁLISE E DESENVOLVIMENTO DE SISTEMAS
 
+## Configuração de IP para execução do TechSpace
 
-Professores(as), ou demais usuários, esses são os arquivos e lugares que DEVE-SE TROCAR O IP:
+Para executar o TechSpace em outro computador ou ambiente de rede, é necessário configurar o endereço IP do servidor onde o XAMPP está instalado.
+
+O endereço utilizado originalmente no desenvolvimento foi `192.168.15.14`. Esse endereço é específico da rede local utilizada durante o desenvolvimento e deverá ser substituído pelo IP correspondente ao ambiente de execução.
+API PHP — XAMPP:
 
 C:\xampp\htdocs\techspace_api\certificados\gerar_pdf_certificado.php:
 
@@ -27,3 +31,10 @@ C:\Users\nome_do_usuario\AndroidStudioProjects\TechSpace\app\src\main\java\com\t
 
 LINHA 9:    public static final String BASE_URL = "http://192.168.15.14/techspace_api/";
  
+
+### Observações importantes
+
+- O computador e o dispositivo Android devem conseguir acessar o servidor pela rede.
+- O XAMPP deve estar em execução e o Apache precisa estar ativo.
+- Em outro ambiente, o IP deverá ser identificado e configurado novamente.
+- Caso o sistema seja hospedado em um servidor externo, as URLs deverão ser ajustadas para o domínio correspondente.
