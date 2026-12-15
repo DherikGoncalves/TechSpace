@@ -380,16 +380,7 @@ CREATE TABLE `reset_tokens` (
 --
 
 INSERT INTO `reset_tokens` (`id`, `email`, `token`, `expiracao`) VALUES
-(1, 'dherikeduardo@gmail.com', '17a22e1c2ca3c796c1f77d1fc458063c', '2026-04-06 21:48:09'),
-(2, 'dherikeduardo@gmail.com', 'e5d298b415f8cfdf5c9f41ef4cdd7361', '2026-04-06 21:48:47'),
-(3, 'dherikeduardo@gmail.com', 'e1df29e88fb954ecb458a6f3f8ef82a2', '2026-04-06 22:23:23'),
-(4, 'dherikeduardo@gmail.com', 'b0a6afd0e9b91fd8ef94b51690a1a408', '2026-04-10 20:52:43'),
-(5, 'dherikeduardo@gmail.com', 'e1ae5463f77eae2efc98bc5443559a3b', '2026-04-10 20:58:20'),
-(7, 'dherikeduardo@gmail.com', '1efd2167fc34cece3b1a15423f628656', '2026-07-08 23:33:01'),
-(8, 'dherikeduardo@gmail.com', 'ad94fc1dbbd5aa79b5c250962e7dd51c', '2026-07-08 23:34:20'),
-(9, 'dherikeduardo@gmail.com', '378da3de4ea9982e1f6dd539080e04b0', '2026-11-12 07:28:58'),
-(10, 'eduardo2005luciano@gmail.com', '34de70ceb466066a11a3b309c309de02', '2026-11-13 01:20:17'),
-(12, 'dherikeduardo@gmail.com', 'a17b44428129997eafe9e81d588dfa08', '2026-12-04 04:47:47');
+(1, 'DherikEduard0@gmail.com', '17a22e1c2ca3c796c1f77d1fc458063c', '2026-04-06 21:48:09');
 
 -- --------------------------------------------------------
 
