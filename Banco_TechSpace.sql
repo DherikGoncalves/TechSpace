@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Tempo de geração: 15/12/2026 às 06:00
+-- Tempo de geração: 15/12/2026 às 07:25
 -- Versão do servidor: 10.4.32-MariaDB
 -- Versão do PHP: 8.2.12
 
@@ -565,16 +565,16 @@ CREATE TABLE `usuarios` (
 --
 
 INSERT INTO `usuarios` (`id_usuario`, `nome`, `cpf`, `telefone`, `email`, `senha`, `tipo_usuario`, `aprovado`, `data_cadastro`, `foto_perfil`) VALUES
-(104, 'Dherik Eduardo de Souza Gonçalves', '45781236856', '18996927333', 'Dherikeduardo@gmail.com', '$2y$10$BQE1EBtxbEhphFl7EElLYevptO9X7t3.Lad9.RPKy9lZ2lcri0eGy', 'professor', 1, '2025-10-27 15:25:00', 'uploads/professores/6b122e3a41ea0_foto_perfil_1796353692571.jpg'),
-(113, 'Dherik Eduardo de Souza Gonçalves', '45781236857', '18996927333', 'dherikgoncalves207@gmail.com', '$2y$10$5WmKMT.x7oMmUmWT7bPRSOLlrGa4h2KvypJC6AOOPBjVcJdimj96.', 'professor', 1, '2026-09-30 20:19:21', NULL),
+(104, 'Dherik Eduardo de Souza', '45781236859', '18996927332', 'DherikEduard0@gmail.com', '$2y$10$BQE1EBtxbEhphFl7EElLYevptO9X7t3.Lad9.RPKy9lZ2lcri0eGy', 'professor', 1, '2025-10-27 15:25:00', 'uploads/professores/6b122e3a41ea0_foto_perfil_1796353692571.jpg'),
+(113, 'Dherik Eduardo', '45781236858', '18996927338', 'dherikgon9@gmail.com', '$2y$10$5WmKMT.x7oMmUmWT7bPRSOLlrGa4h2KvypJC6AOOPBjVcJdimj96.', 'professor', 1, '2026-09-30 20:19:21', NULL),
 (114, 'aluno 1', '11111111111', '18996927333', 'aluno1@techspace.com', '$2y$10$0fLINyeq5z.h9zSVaBaTluDqqOr62ouGohbvDqWAWSru5Jt6aLb9W', 'aluno', 0, '2026-11-08 21:51:02', NULL),
 (115, 'Administrador 01', '00000000000', '00000000000', 'Admin@techspace.com', '$2y$10$5VwYLvC0NYjJsP0bt8HzIeswAxHCsIl3IMcR3tOIksuFIzbtEvh2K', 'admin', 0, '2026-11-10 21:21:31', NULL),
-(116, 'Raíssa Enita Dias', '48638349858', '18991483107', 'RaissaEnitaDias@gmail.com', '$2y$10$2NAgCpWqDUUoaapnemAylebsQbnLSqLck9uTnB6kDyDVJhCMOLZVu', 'aluno', 0, '2026-11-10 23:39:58', 'uploads/professores/6af3d5cbe2771_foto_perfil_1794364934683.jpg'),
+(116, 'Raíssa Enita', '48638349811', '18991483111', 'RaissaEnita@gmail.com', '$2y$10$2NAgCpWqDUUoaapnemAylebsQbnLSqLck9uTnB6kDyDVJhCMOLZVu', 'aluno', 0, '2026-11-10 23:39:58', 'uploads/professores/6af3d5cbe2771_foto_perfil_1794364934683.jpg'),
 (117, 'Rafael Fernandes da Silva', '18181818181', '18181818181', 'RafaelF@gmail.com', '$2y$10$SMLeKCnsZ07OVCNV6.CLveY/LcXnYsyNehTRZj98TSqMu7MRkfPh2', 'professor', 0, '2026-11-11 22:16:20', 'uploads/professores/6af51e324192b_9c996ca92a001d6b570727cc12727c4d.jpg'),
 (119, 'Aluno 2', '22222222222', '22222222222', 'Aluno2@techspace.com', '$2y$10$zhnz3qcxu4WypVgtNEzjnOjuchTtrR8MOVBZ1epTyhdkBEwR1ocZe', 'aluno', 0, '2026-11-12 02:24:31', 'uploads/professores/6af54de317990_foto_perfil_1794461216678.jpg'),
 (120, 'Professor 3', '33333333333', '33333333333', 'Professor3@gmail.com', '$2y$10$JS/m9Qgh2o9GrRkVGlCEoOnh0joNISqGy3Se99j1Y2bkHe9vyc8He', 'professor', 0, '2026-11-12 02:25:40', NULL),
 (121, 'Aluno 4', '44444444444', '44444444444', 'Aluno4@gmail.com', '$2y$10$9gLbXkQNVSp4Xgf.NtoJduCbtwMCGAXd1T5oragbFAS1TCuAAzd.a', 'aluno', 0, '2026-11-12 02:28:43', 'uploads/professores/6af5500c4b0a1_foto_perfil_1794461769878.jpg'),
-(122, 'Eduardo Luciano', '56176936801', '18996403917', 'eduardo2005luciano@gmail.com', '$2y$10$UoEllweYCL32z3G3XAI.DeBAMXg2D.4YLR7XLZFOPJqrnjn.PHESq', 'professor', 0, '2026-11-12 20:20:08', NULL),
+(122, 'Eduardo Luciano', '56176936899', '18996403888', 'eduardo2005@gmail.com', '$2y$10$UoEllweYCL32z3G3XAI.DeBAMXg2D.4YLR7XLZFOPJqrnjn.PHESq', 'professor', 0, '2026-11-12 20:20:08', NULL),
 (123, '1', '96868646464', '49768686860', '1@gmail.com', '$2y$10$AquT5UtpnNiIgR5KuiFpFO0Z2dzV8PRb9xt/iA0AmO3UWQwqzwjDi', 'aluno', 0, '2026-11-12 22:53:57', NULL);
 
 --
